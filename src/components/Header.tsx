@@ -83,7 +83,7 @@ export default function Header() {
       <div className="relative flex items-center justify-between gap-4 px-5 py-3 lg:px-10 lg:py-4">
         <Link href="/" aria-label="Ir al inicio de HostPro Panamá" className="shrink-0">
           <Image
-            src="/logos/hostpro-logo-horizontal.webp"
+            src="/logos/hostpro-logo-horizontal-navidad.webp"
             alt="HostPro Panamá"
             width={640}
             height={640}
